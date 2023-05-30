@@ -1,4 +1,4 @@
-## This is my report for the Community Bonding Period. During this period (4th May – 28th May), I performed the following tasks:
+## Community Bonding Period (4th May – 28th May):
 
 * Introduced myself over the ZOO-project slack channel and had a meeting with my mentors where we discussed the project expectations, expected coding, testing standards, etc.
 * Introduced myself and my contribution to ZOO-project in the soc mailing list [1] and Zoo-discussion mailing list [2] and requested feedback or suggestions on the project.
