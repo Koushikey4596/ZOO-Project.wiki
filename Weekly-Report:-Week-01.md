@@ -1,4 +1,4 @@
-# Weekly report for the ZOO-project (30th May – 2nd June). 
+# Weekly report for the ZOO-project (29th May – 2nd June). 
 
 ## The list of tasks is summarised below:
 
