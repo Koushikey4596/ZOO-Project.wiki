@@ -5,7 +5,6 @@
 3. Run the tests for OGC API - Processes - Part 1: Core from local machine, cite test instance using local ZOO-Project instance as Instance Under Test (IUT in the JAVA code associated with the CITE team code available from here [2]
 4. We had some errors While building docker and setting up and running the team engine on a local server. To debug the error, we did the following steps:
 
-* Modify etc/apt/sources.list to get an apt-get update.
 * Build team engine with latest team engine GitHub repository 
 * Modify the source code [3] by adding debugging information
 * Using Dockerfile [4] to build the teamengine and the ETS locally 
