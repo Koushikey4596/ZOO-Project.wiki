@@ -20,8 +20,7 @@
 
 [3] [https://github.com/opengeospatial/ets-ogcapi-processes10/pull/72/commits](https://github.com/opengeospatial/ets-ogcapi-processes10/pull/72/commits)
 
-[4] [https://github.com/opengeospatial/ets-ogcapi-processes10/blob/master/src/main/java/org/opengis/cite/ogcapiprocesses10/CommonFixture.java]
-(https://github.com/opengeospatial/ets-ogcapi-processes10/blob/master/src/main/java/org/opengis/cite/ogcapiprocesses10/CommonFixture.java)
+[4] [https://github.com/opengeospatial/ets-ogcapi-processes10/blob/master/src/main/java/org/opengis/cite/ogcapiprocesses10/CommonFixture.java](https://github.com/opengeospatial/ets-ogcapi-processes10/blob/master/src/main/java/org/opengis/cite/ogcapiprocesses10/CommonFixture.java)
 
 [5] [https://github.com/opengeospatial/ets-ogcapi-processes10/blob/master/src/main/java/org/opengis/cite/ogcapiprocesses10/util/JsonUtils.java](https://github.com/opengeospatial/ets-ogcapi-processes10/blob/master/src/main/java/org/opengis/cite/ogcapiprocesses10/util/JsonUtils.java)
 
