@@ -13,7 +13,7 @@
 
 [1] [https://github.com/opengeospatial/ets-ogcapi-processes10/blob/master/Dockerfile](https://github.com/opengeospatial/ets-ogcapi-processes10/blob/master/Dockerfile)
 
-[2] [localhost:8080/teamengine](localhost:8080/teamengine)
+[2] [https://localhost:8080/teamengine](https://localhost:8080/teamengine)
 
 [3][ https://github.com/opengeospatial/ets-ogcapi-processes10]( https://github.com/opengeospatial/ets-ogcapi-processes10)
 
