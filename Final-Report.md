@@ -1,7 +1,7 @@
 # Title and Organization
 
-- Project: Getting ready with ZOO-Project for the OGC Compliance Testing
-- Organization: OSGeo (Open Source Geospatial Foundation), Zoo-Project
+- **Project**: Getting ready with ZOO-Project for the OGC Compliance Testing
+- **Organization**: OSGeo (Open Source Geospatial Foundation), Zoo-Project
 
 # Abstract
 
